@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tauryuan.classschedule",
+      "sha256_cert_fingerprints": [
+        "B3:DF:2F:3D:AC:51:2B:13:7C:B1:32:11:8D:1D:E9:77:3F:64:85:8B:F5:51:8F:EA:F8:B5:C1:39:72:3D:77:F4"
+      ]
+    }
+  }
+]
