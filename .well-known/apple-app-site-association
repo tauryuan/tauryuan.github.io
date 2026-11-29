@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["TEAMID.com.tauryuan.classschedule"],
+        "appIDs": ["D95Z87M9F7.com.tauryuan.classschedule"],
         "components": [{ "/": "/class-schedule/s/*", "comment": "Class Schedule shared links" }]
       }
     ]
