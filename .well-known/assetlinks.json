@@ -5,7 +5,11 @@
       "namespace": "android_app",
       "package_name": "com.tauryuan.classschedule",
       "sha256_cert_fingerprints": [
-        "B3:DF:2F:3D:AC:51:2B:13:7C:B1:32:11:8D:1D:E9:77:3F:64:85:8B:F5:51:8F:EA:F8:B5:C1:39:72:3D:77:F4"
+        "B3:DF:2F:3D:AC:51:2B:13:7C:B1:32:11:8D:1D:E9:77:3F:64:85:8B:F5:51:8F:EA:F8:B5:C1:39:72:3D:77:F4",
+        "BB:DA:62:EB:BC:39:BD:74:EC:F0:A5:24:EB:00:D6:06:F1:2A:F8:B7:14:14:0E:0F:28:ED:D7:4F:52:AD:09:7D",
+        "3A:4B:C0:3F:00:A3:32:96:1D:A0:40:BD:82:29:1A:6A:E9:74:58:FA:95:0E:EF:1B:C0:60:F1:04:47:F7:EF:F1",
+        "CB:87:DF:3D:DF:9B:52:A1:BD:81:34:C6:B1:B8:4F:90:A9:22:34:4A:DF:76:BC:63:51:AF:61:21:76:21:35:9F",
+        "EF:5D:59:B3:2C:B4:DF:33:65:2D:1A:9A:07:CA:62:8A:66:1D:2E:6E:87:A8:BE:55:DA:BC:0A:B2:76:57:3E:39"
       ]
     }
   }
